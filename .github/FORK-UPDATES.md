@@ -7,7 +7,7 @@ It updates itself through GitHub. You only tap "Update" on the tablet.
 
 1. Once a day, GitHub checks whether RustDesk has released a new version.
 2. If there is one, GitHub adds the tablet fixes to it, builds the app (about an hour),
-   and puts it on this page: **https://github.com/M0tie/rustdesk/releases**
+   and puts it on this page: **https://github.com/M0tie/rustdesk-keeb/releases**
 3. Obtainium on the tablet notices the new release and offers the update.
 
 This costs nothing: GitHub builds public projects for free.
@@ -17,14 +17,14 @@ This costs nothing: GitHub builds public projects for free.
 1. Install **Obtainium** (a free app that installs updates from GitHub):
    - get it from https://github.com/ImranR98/Obtainium/releases (download
      `app-arm64-v8a-release.apk`) or from F-Droid / IzzyOnDroid.
-2. Open Obtainium → **Add app** → paste `https://github.com/M0tie/rustdesk` → **Add**.
+2. Open Obtainium → **Add app** → paste `https://github.com/M0tie/rustdesk-keeb` → **Add**.
 3. It finds "RustDesk Keeb". If it says an update is available, tap **Install** once
    so Obtainium is linked to the app. Your saved computers and settings stay.
 4. In Obtainium → **Settings**: turn on background update checks and allow notifications.
 
 From then on: when you get an Obtainium notification, open it and tap **Update**.
 
-**Without Obtainium:** open https://github.com/M0tie/rustdesk/releases/latest on the
+**Without Obtainium:** open https://github.com/M0tie/rustdesk-keeb/releases/latest on the
 tablet, download the `.apk` file and open it. It installs over the old version.
 
 ## If an update fails
@@ -34,7 +34,7 @@ GitHub opens an issue named "Auto-update to X.Y.Z failed" on the fork and emails
 - **Nothing breaks.** The app on your tablet keeps working on the previous version.
   The official RustDesk app from the Play Store is always a fallback.
 - **"The build failed"**: often a temporary GitHub problem. Close the issue; the next
-  daily check tries again. Or retry now: on github.com/M0tie/rustdesk open **Actions**
+  daily check tries again. Or retry now: on github.com/M0tie/rustdesk-keeb open **Actions**
   → **Fork auto-update APK** → **Run workflow** → **Run workflow**.
 - **"Could not be applied automatically"**: RustDesk changed the same code the fixes
   change. Someone has to edit the code on branch `android-hw-keyboard`. Until then, stay
